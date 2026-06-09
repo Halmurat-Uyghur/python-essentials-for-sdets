@@ -1,0 +1,7 @@
+{
+  "products": [
+    { "sku": "BOOK", "name": "The Pragmatic Programmer", "price_cents": 4200, "tags": ["paper", "bestseller"], "stock": 5 },
+    { "sku": "PEN",  "name": "Gel Pen (black)",          "price_cents": 250,  "tags": ["stationery"],            "stock": 40 },
+    { "sku": "MUG",  "name": "Test-Driven Mug",          "price_cents": 1500, "tags": ["ceramic", "bestseller"], "stock": 0 }
+  ]
+}

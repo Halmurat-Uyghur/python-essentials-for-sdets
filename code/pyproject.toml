@@ -1,0 +1,12 @@
+[project]
+name = "shop-essentials"
+version = "0.1.0"
+description = "Reference repo for the Python Essentials for SDETs course"
+requires-python = ">=3.13"
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
